@@ -1,0 +1,48 @@
+{
+  "data": {
+    "books": [
+      {
+        "id": 2004, "title": "Words of Radiance", "subtitle": null,
+        "release_date": "2014-03-04", "release_year": 2014, "description": "Book two of the Stormlight Archive.",
+        "contributions": [ { "contribution": null, "author": { "name": "Brandon Sanderson" } } ],
+        "featured_book_series": { "position": 2, "series": { "name": "The Stormlight Archive" } },
+        "book_series": [ { "position": 2, "series": { "name": "The Stormlight Archive" } } ],
+        "default_ebook_edition": null,
+        "default_physical_edition": { "isbn_10": "0765326361", "isbn_13": "9780765326362", "release_date": "2014-03-04", "publisher": { "name": "Tor Books" }, "language": { "code2": "en", "code3": "eng", "language": "English" } }
+      },
+      {
+        "id": 2002, "title": "The Way of Kings Prime", "subtitle": null,
+        "release_date": "2020-11-24", "release_year": 2020, "description": "The original 2002 draft of The Way of Kings.",
+        "contributions": [ { "contribution": null, "author": { "name": "Brandon Sanderson" } } ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      },
+      {
+        "id": 2001, "title": "The Way of Kings", "subtitle": null,
+        "release_date": "2010-08-31", "release_year": 2010, "description": "Roshar is a world of stone and storms.",
+        "contributions": [
+          { "contribution": null, "author": { "name": "Brandon Sanderson" } },
+          { "contribution": "Illustrator", "author": { "name": "Isaac Stewart" } }
+        ],
+        "featured_book_series": { "position": 1, "series": { "name": "The Stormlight Archive" } },
+        "book_series": [
+          { "position": 1, "series": { "name": "The Stormlight Archive" } },
+          { "position": 1, "series": { "name": "The Cosmere" } }
+        ],
+        "default_ebook_edition": { "isbn_10": null, "isbn_13": "9781429992800", "release_date": "2010-08-31", "publisher": { "name": "Tor Books" }, "language": { "code2": "en", "code3": "eng", "language": "English" } },
+        "default_physical_edition": { "isbn_10": "0765326353", "isbn_13": "9780765326355", "release_date": "2010-08-31", "publisher": { "name": "Tor Books" }, "language": { "code2": "en", "code3": "eng", "language": "English" } }
+      },
+      {
+        "id": 2003, "title": "The Way of the Kings", "subtitle": "A History of Medieval Monarchy",
+        "release_date": "1998-01-01", "release_year": 1998, "description": "A survey of European kingship.",
+        "contributions": [ { "contribution": null, "author": { "name": "Margaret Ellison" } } ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "data": {
+    "editions": [
+      {
+        "title": "The Hound of the Baskervilles",
+        "subtitle": null,
+        "isbn_10": "0141034327",
+        "isbn_13": "9780141034324",
+        "release_date": "2008-03-04",
+        "publisher": {
+          "name": "Penguin Books"
+        },
+        "language": {
+          "code2": "en",
+          "code3": "eng",
+          "language": "English"
+        },
+        "book": {
+          "id": 1001,
+          "title": "The Hound of the Baskervilles",
+          "subtitle": "the Ultimate Collection",
+          "release_date": "1902-04-01",
+          "release_year": 1902,
+          "description": "Sherlock Holmes and Dr. Watson investigate the legend of a supernatural hound on Dartmoor.",
+          "contributions": [
+            {
+              "contribution": null,
+              "author": {
+                "name": "Arthur Conan Doyle"
+              }
+            },
+            {
+              "contribution": "Introduction",
+              "author": {
+                "name": "Christopher Frayling"
+              }
+            }
+          ],
+          "featured_book_series": {
+            "position": 5,
+            "series": {
+              "name": "Sherlock Holmes"
+            }
+          },
+          "book_series": [
+            {
+              "position": 5,
+              "series": {
+                "name": "Sherlock Holmes"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

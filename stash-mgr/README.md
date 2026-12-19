@@ -1,78 +1,38 @@
+<div align="center">
+
 # stash-mgr
 
-A TUI tool for managing git stashes. Browse, preview, apply, and delete stashes in one tab — selectively create new stashes from specific files in the other.
+**Browse, preview, and manage your git stashes from a simple terminal UI.**
 
-Built with Rust using [ratatui](https://github.com/ratatui/ratatui) and [git2](https://github.com/rust-lang/git2-rs).
+![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey?style=flat-square)
+![Built with](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square)
 
-## Features
+<img src="docs/images/demo.gif" alt="stash-mgr demo" width="720">
 
-- **Two-tab interface** — switch between Create Stash and Manage Stashes with `Tab`
-- **File-level selective stashing** — pick exactly which files to stash using checkboxes
-- **Live diff preview** — syntax-colored, scrollable diff of the selected stash
-- **Stash operations** — apply, pop, and drop with confirmation for destructive actions
-- **Vim keybindings** — `j`/`k` for navigation, `h`/`l` for scrolling, `Ctrl+d`/`Ctrl+u` for half-page scroll
-- **User-friendly errors** — plain English messages with actionable remedies
-- **Performance safeguards** — diffs capped at 10K lines, file lists at 1K entries
+</div>
 
-## Building
+## What it does
 
-Requires [Rust](https://rustup.rs/) (edition 2024).
+stash-mgr gives you two tabs. One lets you pick exactly which files to stash. The other lets you browse your stashes with a live, colored diff, then apply, pop, or drop them. It uses Vim-style keys (`j`/`k`, `h`/`l`).
 
-```sh
-cargo build --release
+## Install
+
+Needs [Rust](https://rustup.rs/).
+
+```bash
+git clone https://github.com/faulker/ai-slop.git
+cd ai-slop/stash-mgr
+./_install.sh    # builds, then symlinks into ~/.local/bin
 ```
 
-The binary will be at `target/release/stash-mgr`.
+## Quick start
 
-## Usage
+Run it from anywhere inside a git repository.
 
-Run from any directory inside a git repository:
-
-```sh
+```bash
 stash-mgr
 ```
 
-### Keybindings
+`Tab` switches tabs, `Space` selects files, `s` stashes them, `q` quits.
 
-#### Global
-
-| Key | Action |
-|-----|--------|
-| `Tab` | Switch to next tab |
-| `Shift+Tab` | Switch to previous tab |
-| `q` | Quit |
-
-#### Create Stash tab
-
-| Key | Action |
-|-----|--------|
-| `Up` / `k` | Move selection up |
-| `Down` / `j` | Move selection down |
-| `Space` | Toggle file selection |
-| `s` | Create stash from selected files |
-
-When the message prompt appears:
-
-| Key | Action |
-|-----|--------|
-| Type | Enter stash message |
-| `Enter` | Confirm and create stash |
-| `Esc` | Cancel |
-
-#### Manage Stashes tab
-
-| Key | Action |
-|-----|--------|
-| `Up` / `k` | Move selection up |
-| `Down` / `j` | Move selection down |
-| `Left` / `h` | Scroll diff up |
-| `Right` / `l` | Scroll diff down |
-| `Ctrl+u` | Scroll diff up half page |
-| `Ctrl+d` | Scroll diff down half page |
-| `a` | Apply selected stash (keep in list) |
-| `p` | Pop selected stash (apply and remove) |
-| `d` | Drop selected stash (with confirmation) |
-
-## License
-
-MIT
+Build, test, and full keybindings: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)

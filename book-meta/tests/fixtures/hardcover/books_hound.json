@@ -1,0 +1,33 @@
+{
+  "data": {
+    "books": [
+      {
+        "id": 1001, "title": "The Hound of the Baskervilles", "subtitle": null,
+        "release_date": "1902-04-01", "release_year": 1902, "description": "Sherlock Holmes and Dr. Watson investigate the legend of a supernatural hound on Dartmoor.",
+        "contributions": [ { "contribution": null, "author": { "name": "Arthur Conan Doyle" } } ],
+        "featured_book_series": { "position": 5, "series": { "name": "Sherlock Holmes" } },
+        "book_series": [ { "position": 5, "series": { "name": "Sherlock Holmes" } } ],
+        "default_ebook_edition": null,
+        "default_physical_edition": { "isbn_10": "0141034327", "isbn_13": "9780141034324", "release_date": "2008-03-04", "publisher": { "name": "Penguin Books" }, "language": { "code2": "en", "code3": "eng", "language": "English" } }
+      },
+      {
+        "id": 4001, "title": "The Hound of the Baskervilles", "subtitle": "A Graphic Novel",
+        "release_date": "2009-01-01", "release_year": 2009, "description": "Comic adaptation.",
+        "contributions": [ { "contribution": null, "author": { "name": "Ian Edginton" } } ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      },
+      {
+        "id": 4002, "title": "The Sign of the Four", "subtitle": null,
+        "release_date": "1890-02-01", "release_year": 1890, "description": "The second Sherlock Holmes novel.",
+        "contributions": [ { "contribution": null, "author": { "name": "Arthur Conan Doyle" } } ],
+        "featured_book_series": { "position": 2, "series": { "name": "Sherlock Holmes" } },
+        "book_series": [ { "position": 2, "series": { "name": "Sherlock Holmes" } } ],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      }
+    ]
+  }
+}

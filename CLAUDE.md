@@ -17,9 +17,11 @@ Treat each subproject folder as a separate project:
 
 - **aetr/** (Rust core + Swift macOS app + Kotlin Android app): encrypted text/voice sent as COFDM audio bursts through analog FM radios; shared `aetr-core` does all crypto/FEC/modem work via UniFFI. Has its own `docs/`; `cargo test -p aetr-core --release`, `macos/build.sh`, `android/gradlew assembleDebug`.
 - **AudioMerge/** (Rust CLI): recursively merges MP3 files from subdirectories into consolidated files (e.g. audiobooks). `cargo build`, `cargo run`.
+- **book-meta/** (Rust CLI + TUI): auto-discovers EPUB/PDF metadata (title, author, series) via local extraction, OCR and Claude fallback, and Hardcover lookup, writing it into files for BookHeaven and optionally syncing the BookHeaven Server SQLite DB. `cargo test`, `cargo run -- scan <dir>`.
 - **BookmarkCleaner/** (Rust TUI): scans exported browser bookmarks for dead links, lets you review/remove them, upgrades HTTP to HTTPS. `cargo run`.
 - **claude-usage/** (Rust CLI): pulls Claude Code usage from the Anthropic API using the OAuth token in the macOS Keychain. `cargo run`.
 - **disable-imusic/** (Swift macOS menu bar app, SwiftPM): force-quits Apple Music whenever it launches (e.g. from a media key), leaving other players alone. Optional hidden mode plus a settings window. `swift test`, `./build.sh [--install]`.
+- **dotsync/** (Rust core + CLI + SwiftUI macOS menu bar app): installs tools and syncs their configs across Macs via a local folder or S3-compatible storage. `cargo test`, `macos/build.sh`.
 - **fractal-flow/** (Rust, wgpu + egui): endless high-detail fractal visuals (perturbation deep zooms, Julia morphs, raymarched 3D flythroughs) with crossfades, a settings panel, and Chromecast streaming via ffmpeg HLS. `cargo test`, `cargo run --release`.
 - **humble-game-check/** (Rust CLI): lists unrevealed Humble Bundle Steam keys for games not already in your Steam library, matching by app id then fuzzy name. `cargo test`, `cargo run`.
 - **obd2-writer/** (Rust CLI + TUI): reads/writes a 2023 Toyota Tacoma's ECUs over Bluetooth via an OBDLink MX+ scanner (plus read-only BMW R 1250 GSA K51 support), with live dashboards, DID scanning, and backup/restore. Has its own `CLAUDE.md`.

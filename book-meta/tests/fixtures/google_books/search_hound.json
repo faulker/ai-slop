@@ -1,0 +1,29 @@
+{
+  "totalItems": 2,
+  "items": [
+    {
+      "id": "gbHound01",
+      "volumeInfo": {
+        "title": "The Hound of the Baskervilles",
+        "authors": ["Arthur Conan Doyle"],
+        "publisher": "Penguin Classics",
+        "publishedDate": "2008",
+        "description": "Google description of the Hound of the Baskervilles.",
+        "industryIdentifiers": [
+          { "type": "OTHER", "identifier": "PKEY:123" },
+          { "type": "ISBN_13", "identifier": "9780141034324" }
+        ],
+        "language": "en"
+      }
+    },
+    {
+      "id": "gbHound02",
+      "volumeInfo": {
+        "title": "The Hound of the Baskervilles",
+        "subtitle": "A Graphic Novel",
+        "authors": ["Ian Edginton"],
+        "publishedDate": "2009-01"
+      }
+    }
+  ]
+}

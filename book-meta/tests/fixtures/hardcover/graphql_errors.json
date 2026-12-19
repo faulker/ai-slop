@@ -1,0 +1,8 @@
+{
+  "errors": [
+    {
+      "message": "field 'isbn' not found in type: 'editions'",
+      "extensions": { "path": "$.selectionSet.editions.selectionSet.isbn", "code": "validation-failed" }
+    }
+  ]
+}

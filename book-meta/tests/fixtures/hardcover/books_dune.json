@@ -1,0 +1,36 @@
+{
+  "data": {
+    "books": [
+      {
+        "id": 3001, "title": "Dune", "subtitle": null,
+        "release_date": "1965-08-01", "release_year": 1965, "description": "Set on the desert planet Arrakis.",
+        "contributions": [ { "contribution": null, "author": { "name": "Frank Herbert" } } ],
+        "featured_book_series": { "position": 1, "series": { "name": "Dune" } },
+        "book_series": [ { "position": 1, "series": { "name": "Dune" } } ],
+        "default_ebook_edition": { "isbn_10": null, "isbn_13": "9780441013593", "release_date": "2005-08-02", "publisher": { "name": "Ace" }, "language": { "code2": "en", "code3": "eng", "language": "English" } },
+        "default_physical_edition": null
+      },
+      {
+        "id": 3002, "title": "Dune", "subtitle": "The Graphic Novel, Book 1",
+        "release_date": "2020-11-24", "release_year": 2020, "description": "Graphic novel adaptation.",
+        "contributions": [
+          { "contribution": null, "author": { "name": "Brian Herbert" } },
+          { "contribution": null, "author": { "name": "Kevin J. Anderson" } }
+        ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      },
+      {
+        "id": 3003, "title": "Dune Messiah", "subtitle": null,
+        "release_date": "1969-01-01", "release_year": 1969, "description": "Twelve years after the events of Dune.",
+        "contributions": [ { "contribution": null, "author": { "name": "Frank Herbert" } } ],
+        "featured_book_series": { "position": 2, "series": { "name": "Dune" } },
+        "book_series": [ { "position": 2, "series": { "name": "Dune" } } ],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      }
+    ]
+  }
+}

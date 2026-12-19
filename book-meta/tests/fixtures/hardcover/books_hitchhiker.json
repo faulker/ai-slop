@@ -1,0 +1,33 @@
+{
+  "data": {
+    "books": [
+      {
+        "id": 6001, "title": "The Hitchhiker's Guide to the Galaxy", "subtitle": null,
+        "release_date": "1979-10-12", "release_year": 1979, "description": "Seconds before Earth is demolished, Arthur Dent is plucked off the planet.",
+        "contributions": [ { "contribution": null, "author": { "name": "Douglas Adams" } } ],
+        "featured_book_series": { "position": 1, "series": { "name": "The Hitchhiker's Guide to the Galaxy" } },
+        "book_series": [ { "position": 1, "series": { "name": "The Hitchhiker's Guide to the Galaxy" } } ],
+        "default_ebook_edition": { "isbn_10": null, "isbn_13": "9780345453747", "release_date": "2002-01-01", "publisher": { "name": "Del Rey" }, "language": { "code2": "en", "code3": "eng", "language": "English" } },
+        "default_physical_edition": null
+      },
+      {
+        "id": 6002, "title": "The Hitchhiker's Guide to the Galaxy", "subtitle": "The Original Radio Scripts",
+        "release_date": "1985-01-01", "release_year": 1985, "description": "The original BBC radio scripts.",
+        "contributions": [ { "contribution": null, "author": { "name": "Douglas Adams" } } ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      },
+      {
+        "id": 6003, "title": "The Restaurant at the End of the Universe", "subtitle": null,
+        "release_date": "1980-10-01", "release_year": 1980, "description": "The second book.",
+        "contributions": [ { "contribution": null, "author": { "name": "Douglas Adams" } } ],
+        "featured_book_series": { "position": 2, "series": { "name": "The Hitchhiker's Guide to the Galaxy" } },
+        "book_series": [ { "position": 2, "series": { "name": "The Hitchhiker's Guide to the Galaxy" } } ],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      }
+    ]
+  }
+}

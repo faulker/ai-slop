@@ -1,0 +1,33 @@
+{
+  "data": {
+    "books": [
+      {
+        "id": 5001, "title": "Project Hail Mary", "subtitle": null,
+        "release_date": "2021-05-04", "release_year": 2021, "description": "Ryland Grace is the sole survivor on a desperate mission.",
+        "contributions": [ { "contribution": null, "author": { "name": "Andy Weir" } } ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": { "isbn_10": null, "isbn_13": "9780593135211", "release_date": "2021-05-04", "publisher": { "name": "Ballantine Books" }, "language": { "code2": "en", "code3": "eng", "language": "English" } },
+        "default_physical_edition": null
+      },
+      {
+        "id": 5002, "title": "Hail Mary", "subtitle": null,
+        "release_date": "2015-06-01", "release_year": 2015, "description": "A football memoir.",
+        "contributions": [ { "contribution": null, "author": { "name": "Tom Granger" } } ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      },
+      {
+        "id": 5003, "title": "The Martian", "subtitle": null,
+        "release_date": "2011-09-27", "release_year": 2011, "description": "Mark Watney is stranded on Mars.",
+        "contributions": [ { "contribution": null, "author": { "name": "Andy Weir" } } ],
+        "featured_book_series": null,
+        "book_series": [],
+        "default_ebook_edition": null,
+        "default_physical_edition": null
+      }
+    ]
+  }
+}
